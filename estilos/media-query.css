@@ -1,0 +1,26 @@
+@charset "UTF-8";
+
+/* Typical Device Breakpoits 
+-----------------------------
+Pequenas Telas: de 320px até 579px
+celulares: de 580 até 768px
+Tablets:  de 769px até 992px
+Desktops: de 993px até 1199px
+Grandes Telas(TVs):  acima de 1200px
+*/
+
+@media screen and (min-width: 580px) and (max-width: 992px){
+    section#login{
+        width: 90vw;
+    }
+
+    section#login > div#imagem{
+        float: left;
+        
+    }
+
+    section#login > div#formulario{
+        float: right;
+    }
+    
+}
